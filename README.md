@@ -1,4 +1,4 @@
-# 🛒 SQL Practice Lab
+# SQL Practice Lab
 
 ### 87 hands-on SQL problems, from your first `SELECT` to window functions, all on one realistic retail database.
 
@@ -33,7 +33,7 @@ Every problem in this repository uses the same database: **Meridian Market**, a 
 ## 📂 Repository Structure
 
 ```
-sql-practice-lab/
+SQL-Practice/
 ├── README.md                    ← problem statements (this file)
 ├── LICENSE
 ├── dataset/
@@ -62,8 +62,8 @@ sql-practice-lab/
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/<your-username>/sql-practice-lab.git
-cd sql-practice-lab
+git clone https://github.com/<your-username>/SQL-Practice.git
+cd SQL-Practice
 
 # 2. Create the database and load everything (schema + data)
 createdb meridian_market
