@@ -1,0 +1,13 @@
+supplier_id,supplier_name,contact_email,country,city
+1,Lumen Electronics Ltd,sales@lumen-electronics.example.com,China,Shenzhen
+2,Apex Components Inc,orders@apexcomponents.example.com,USA,San Jose
+3,BrightHome Goods,hello@brighthome.example.com,USA,Columbus
+4,Harbor Kitchenware,,Germany,Hamburg
+5,Northfield Publishing,trade@northfield.example.com,UK,London
+6,Summit Outdoor Co,wholesale@summitoutdoor.example.com,Canada,Calgary
+7,Velocity Sports Supply,info@velocitysports.example.com,USA,Portland
+8,Silverline Beauty,partners@silverline.example.com,France,Lyon
+9,Pinecrest Toys,,USA,Denver
+10,Orion Office Supply,b2b@orionoffice.example.com,India,Pune
+11,GreenLeaf Organics,supply@greenleaf.example.com,India,Bengaluru
+12,Pacific Trade Partners,contact@pacifictrade.example.com,Australia,Sydney

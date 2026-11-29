@@ -1,0 +1,586 @@
+review_id,product_id,customer_id,rating,review_date,review_text
+1,35,165,3,2023-01-09,
+2,6,5,3,2023-01-11,Does the job but could be better.
+3,16,5,4,2023-01-12,"Works well, minor issues."
+4,48,141,4,2023-01-19,
+5,48,106,4,2023-01-19,Happy with this purchase.
+6,37,82,4,2023-01-22,
+7,13,97,1,2023-01-22,Arrived damaged.
+8,44,37,4,2023-01-28,
+9,47,241,3,2023-01-28,"It's okay, nothing special."
+10,36,82,4,2023-01-31,
+11,3,184,5,2023-02-05,
+12,31,184,4,2023-02-05,
+13,21,121,2,2023-02-08,
+14,55,31,3,2023-02-13,
+15,46,243,4,2023-02-13,Solid product for the price.
+16,43,249,4,2023-02-15,Happy with this purchase.
+17,34,231,2,2023-02-15,
+18,23,184,3,2023-02-26,Average quality.
+19,47,121,5,2023-03-03,"Great quality, would buy again."
+20,44,73,4,2023-03-03,Solid product for the price.
+21,20,165,5,2023-03-05,"Perfect gift, highly recommend."
+22,46,114,4,2023-03-06,Happy with this purchase.
+23,33,52,4,2023-03-07,Solid product for the price.
+24,35,98,3,2023-03-10,Average quality.
+25,57,121,3,2023-03-11,Does the job but could be better.
+26,6,231,5,2023-03-11,Absolutely love it!
+27,9,46,4,2023-03-11,
+28,20,156,5,2023-03-12,"Great quality, would buy again."
+29,7,99,3,2023-03-15,Average quality.
+30,12,56,4,2023-03-15,Very good overall.
+31,9,52,5,2023-03-20,Absolutely love it!
+32,53,57,5,2023-03-26,"Five stars, fast delivery too."
+33,4,10,4,2023-03-28,"Works well, minor issues."
+34,53,139,5,2023-03-28,
+35,39,243,2,2023-03-29,Disappointed with the quality.
+36,46,52,5,2023-03-30,"Five stars, fast delivery too."
+37,30,136,2,2023-04-03,Stopped working after a few weeks.
+38,58,5,3,2023-04-03,Does the job but could be better.
+39,24,198,4,2023-04-06,Very good overall.
+40,14,202,3,2023-04-12,"It's okay, nothing special."
+41,10,139,4,2023-04-13,"Works well, minor issues."
+42,48,175,3,2023-04-13,Average quality.
+43,44,57,3,2023-04-14,"It's okay, nothing special."
+44,42,57,4,2023-04-16,
+45,23,198,5,2023-04-17,Exceeded my expectations.
+46,34,57,4,2023-04-17,Solid product for the price.
+47,1,60,5,2023-04-18,Absolutely love it!
+48,30,59,1,2023-04-21,
+49,20,57,5,2023-04-22,
+50,31,5,3,2023-04-23,
+51,11,126,4,2023-04-27,Happy with this purchase.
+52,12,59,4,2023-04-28,"Works well, minor issues."
+53,30,142,2,2023-04-30,Disappointed with the quality.
+54,10,48,4,2023-05-01,Very good overall.
+55,4,60,5,2023-05-02,
+56,3,99,3,2023-05-02,
+57,58,231,4,2023-05-03,Solid product for the price.
+58,15,196,4,2023-05-05,Solid product for the price.
+59,6,208,3,2023-05-06,"It's okay, nothing special."
+60,47,42,4,2023-05-09,
+61,54,59,3,2023-05-10,Does the job but could be better.
+62,51,231,4,2023-05-16,Happy with this purchase.
+63,46,124,2,2023-05-16,
+64,53,143,4,2023-05-17,Very good overall.
+65,14,122,5,2023-05-17,
+66,25,238,5,2023-05-19,
+67,25,74,3,2023-05-26,Does the job but could be better.
+68,39,190,4,2023-05-31,"Works well, minor issues."
+69,50,124,2,2023-06-01,
+70,3,188,3,2023-06-02,
+71,15,130,5,2023-06-08,Exceeded my expectations.
+72,13,122,2,2023-06-09,
+73,53,130,4,2023-06-09,Solid product for the price.
+74,51,188,5,2023-06-10,
+75,15,194,4,2023-06-10,Very good overall.
+76,5,142,4,2023-06-11,Solid product for the price.
+77,46,139,4,2023-06-12,
+78,13,188,3,2023-06-13,"It's okay, nothing special."
+79,19,106,4,2023-06-13,
+80,41,190,4,2023-06-14,
+81,55,90,3,2023-06-16,Average quality.
+82,29,106,3,2023-06-21,Average quality.
+83,41,224,3,2023-06-24,Average quality.
+84,5,124,4,2023-06-24,Solid product for the price.
+85,18,198,5,2023-06-25,Exceeded my expectations.
+86,55,142,3,2023-06-26,
+87,53,237,5,2023-06-27,"Great quality, would buy again."
+88,26,52,3,2023-06-30,
+89,15,231,1,2023-06-30,
+90,58,198,3,2023-07-02,"It's okay, nothing special."
+91,50,90,5,2023-07-03,Exceeded my expectations.
+92,23,224,4,2023-07-03,
+93,13,136,3,2023-07-03,Average quality.
+94,35,211,2,2023-07-04,
+95,11,61,4,2023-07-06,
+96,35,78,2,2023-07-07,Not as described.
+97,50,64,3,2023-07-07,Average quality.
+98,3,136,5,2023-07-11,Absolutely love it!
+99,44,124,3,2023-07-11,Average quality.
+100,47,67,4,2023-07-11,Happy with this purchase.
+101,31,34,4,2023-07-12,
+102,28,161,4,2023-07-13,Very good overall.
+103,53,200,5,2023-07-14,Exceeded my expectations.
+104,15,156,2,2023-07-15,Stopped working after a few weeks.
+105,13,61,2,2023-07-19,Disappointed with the quality.
+106,37,10,4,2023-07-19,Solid product for the price.
+107,6,78,5,2023-07-23,Exceeded my expectations.
+108,39,196,4,2023-07-24,"Works well, minor issues."
+109,32,74,3,2023-07-25,
+110,34,138,3,2023-07-27,"It's okay, nothing special."
+111,48,34,4,2023-07-29,
+112,27,196,5,2023-08-03,"Five stars, fast delivery too."
+113,17,156,3,2023-08-05,Average quality.
+114,49,243,5,2023-08-05,"Five stars, fast delivery too."
+115,39,139,2,2023-08-08,Not as described.
+116,9,47,5,2023-08-08,Exceeded my expectations.
+117,17,198,3,2023-08-08,
+118,20,198,5,2023-08-10,
+119,58,241,2,2023-08-11,Stopped working after a few weeks.
+120,13,143,3,2023-08-12,Average quality.
+121,43,196,5,2023-08-14,Absolutely love it!
+122,48,103,4,2023-08-16,Happy with this purchase.
+123,44,142,4,2023-08-19,Solid product for the price.
+124,15,230,4,2023-08-19,Very good overall.
+125,49,119,3,2023-08-20,Average quality.
+126,40,119,4,2023-08-21,
+127,5,21,4,2023-08-21,Happy with this purchase.
+128,30,196,3,2023-08-22,Does the job but could be better.
+129,57,209,4,2023-08-24,Solid product for the price.
+130,7,77,2,2023-08-25,Not as described.
+131,21,196,4,2023-08-26,"Works well, minor issues."
+132,17,34,2,2023-08-31,Not as described.
+133,53,21,5,2023-09-02,"Great quality, would buy again."
+134,48,57,5,2023-09-04,
+135,34,77,4,2023-09-05,Solid product for the price.
+136,25,188,4,2023-09-06,Happy with this purchase.
+137,32,77,4,2023-09-06,
+138,48,99,5,2023-09-10,"Five stars, fast delivery too."
+139,21,139,3,2023-09-11,Average quality.
+140,30,5,3,2023-09-11,"It's okay, nothing special."
+141,12,236,4,2023-09-12,Happy with this purchase.
+142,24,80,2,2023-09-12,Stopped working after a few weeks.
+143,19,142,4,2023-09-13,Solid product for the price.
+144,42,82,5,2023-09-15,"Five stars, fast delivery too."
+145,43,209,5,2023-09-15,"Perfect gift, highly recommend."
+146,6,66,2,2023-09-21,Stopped working after a few weeks.
+147,36,237,3,2023-09-21,
+148,17,5,4,2023-09-22,"Works well, minor issues."
+149,19,37,4,2023-09-23,
+150,14,68,4,2023-09-24,"Works well, minor issues."
+151,17,152,4,2023-09-28,Solid product for the price.
+152,3,37,4,2023-09-29,
+153,20,194,3,2023-10-01,"It's okay, nothing special."
+154,14,99,4,2023-10-05,Very good overall.
+155,32,230,3,2023-10-06,"It's okay, nothing special."
+156,18,37,4,2023-10-08,Very good overall.
+157,51,98,5,2023-10-09,"Great quality, would buy again."
+158,47,167,4,2023-10-11,"Works well, minor issues."
+159,44,230,3,2023-10-12,Average quality.
+160,7,149,3,2023-10-13,Average quality.
+161,11,175,4,2023-10-16,Happy with this purchase.
+162,10,205,5,2023-10-16,Exceeded my expectations.
+163,12,104,4,2023-10-19,Solid product for the price.
+164,12,103,3,2023-10-21,Average quality.
+165,55,132,4,2023-10-22,Very good overall.
+166,53,117,5,2023-10-22,
+167,10,240,3,2023-10-25,"It's okay, nothing special."
+168,11,32,3,2023-10-26,Does the job but could be better.
+169,4,5,3,2023-10-30,"It's okay, nothing special."
+170,27,18,5,2023-11-02,
+171,16,106,4,2023-11-02,"Works well, minor issues."
+172,7,236,2,2023-11-06,Not as described.
+173,24,21,4,2023-11-07,"Works well, minor issues."
+174,55,21,3,2023-11-07,"It's okay, nothing special."
+175,27,136,5,2023-11-08,"Great quality, would buy again."
+176,30,114,3,2023-11-09,Average quality.
+177,15,173,5,2023-11-10,
+178,20,196,3,2023-11-11,Does the job but could be better.
+179,56,196,4,2023-11-12,
+180,50,175,3,2023-11-13,"It's okay, nothing special."
+181,2,205,5,2023-11-14,
+182,32,184,4,2023-11-14,Solid product for the price.
+183,21,227,4,2023-11-14,Solid product for the price.
+184,22,117,3,2023-11-15,"It's okay, nothing special."
+185,55,236,2,2023-11-16,Not as described.
+186,31,45,4,2023-11-16,
+187,3,124,3,2023-11-16,"It's okay, nothing special."
+188,48,164,5,2023-11-18,
+189,56,80,3,2023-11-19,
+190,11,142,4,2023-11-21,Very good overall.
+191,33,95,4,2023-11-22,Happy with this purchase.
+192,58,195,4,2023-11-22,Happy with this purchase.
+193,2,244,3,2023-11-23,Does the job but could be better.
+194,15,139,4,2023-11-23,
+195,22,192,2,2023-11-25,Disappointed with the quality.
+196,28,45,4,2023-11-26,Happy with this purchase.
+197,18,252,5,2023-11-26,
+198,13,141,3,2023-11-28,Does the job but could be better.
+199,42,178,5,2023-11-28,Exceeded my expectations.
+200,17,184,4,2023-11-29,
+201,1,236,3,2023-11-30,Average quality.
+202,49,196,4,2023-12-01,Happy with this purchase.
+203,49,178,5,2023-12-01,"Five stars, fast delivery too."
+204,5,205,5,2023-12-01,Absolutely love it!
+205,29,223,3,2023-12-02,Does the job but could be better.
+206,1,5,5,2023-12-02,"Perfect gift, highly recommend."
+207,25,178,5,2023-12-03,
+208,50,70,3,2023-12-03,Does the job but could be better.
+209,46,174,2,2023-12-08,Not as described.
+210,55,96,2,2023-12-08,Disappointed with the quality.
+211,39,156,2,2023-12-08,
+212,49,195,4,2023-12-09,
+213,19,227,5,2023-12-10,Absolutely love it!
+214,23,230,5,2023-12-11,Exceeded my expectations.
+215,17,60,3,2023-12-11,"It's okay, nothing special."
+216,46,165,4,2023-12-12,Solid product for the price.
+217,50,252,4,2023-12-12,Solid product for the price.
+218,17,68,3,2023-12-12,"It's okay, nothing special."
+219,12,67,4,2023-12-13,
+220,39,124,4,2023-12-16,"Works well, minor issues."
+221,25,260,3,2023-12-17,
+222,41,178,4,2023-12-17,Very good overall.
+223,27,142,4,2023-12-19,
+224,47,87,5,2023-12-20,
+225,21,214,3,2023-12-21,
+226,55,165,4,2023-12-22,Solid product for the price.
+227,42,228,3,2023-12-22,Average quality.
+228,24,64,2,2023-12-23,Stopped working after a few weeks.
+229,15,243,5,2023-12-24,Absolutely love it!
+230,40,136,4,2023-12-26,
+231,25,223,5,2023-12-26,"Five stars, fast delivery too."
+232,11,204,2,2023-12-27,Not as described.
+233,29,124,2,2023-12-28,Stopped working after a few weeks.
+234,7,239,1,2023-12-28,"Terrible, requesting a refund."
+235,44,200,2,2023-12-29,
+236,50,143,4,2023-12-30,Very good overall.
+237,9,152,4,2024-01-01,Solid product for the price.
+238,5,143,5,2024-01-02,"Five stars, fast delivery too."
+239,19,217,1,2024-01-02,Arrived damaged.
+240,54,57,4,2024-01-02,
+241,11,239,4,2024-01-03,Happy with this purchase.
+242,57,130,2,2024-01-03,Stopped working after a few weeks.
+243,22,143,3,2024-01-03,Does the job but could be better.
+244,23,163,5,2024-01-04,
+245,31,31,3,2024-01-05,Does the job but could be better.
+246,14,245,3,2024-01-05,
+247,41,217,4,2024-01-07,Happy with this purchase.
+248,18,130,4,2024-01-07,Happy with this purchase.
+249,40,99,4,2024-01-08,
+250,28,61,4,2024-01-08,Solid product for the price.
+251,35,82,4,2024-01-08,
+252,29,198,5,2024-01-08,"Five stars, fast delivery too."
+253,12,217,3,2024-01-09,
+254,55,42,4,2024-01-09,
+255,56,99,3,2024-01-09,"It's okay, nothing special."
+256,48,80,3,2024-01-10,
+257,9,70,5,2024-01-11,Exceeded my expectations.
+258,14,142,5,2024-01-12,Exceeded my expectations.
+259,18,248,5,2024-01-14,Exceeded my expectations.
+260,41,5,4,2024-01-15,"Works well, minor issues."
+261,49,202,5,2024-01-15,"Perfect gift, highly recommend."
+262,26,152,4,2024-01-17,
+263,23,205,4,2024-01-18,Very good overall.
+264,29,152,5,2024-01-19,
+265,47,5,2,2024-01-20,Not as described.
+266,35,241,4,2024-01-21,Happy with this purchase.
+267,19,104,5,2024-01-21,
+268,27,82,5,2024-01-21,Exceeded my expectations.
+269,53,82,5,2024-01-22,Absolutely love it!
+270,49,232,5,2024-01-23,Absolutely love it!
+271,47,188,3,2024-01-23,Average quality.
+272,44,103,5,2024-01-25,"Perfect gift, highly recommend."
+273,15,61,3,2024-01-27,"It's okay, nothing special."
+274,42,124,4,2024-01-29,
+275,51,144,4,2024-01-29,Very good overall.
+276,26,244,2,2024-02-01,
+277,23,231,5,2024-02-02,"Perfect gift, highly recommend."
+278,18,5,5,2024-02-05,"Great quality, would buy again."
+279,39,13,3,2024-02-05,Average quality.
+280,33,103,5,2024-02-05,
+281,23,89,5,2024-02-06,"Five stars, fast delivery too."
+282,51,42,4,2024-02-06,
+283,19,78,3,2024-02-08,
+284,26,156,4,2024-02-09,Very good overall.
+285,22,165,4,2024-02-11,Happy with this purchase.
+286,29,28,2,2024-02-12,Not as described.
+287,30,230,2,2024-02-14,Not as described.
+288,4,197,5,2024-02-16,"Great quality, would buy again."
+289,1,67,4,2024-02-19,Solid product for the price.
+290,21,197,3,2024-02-24,
+291,16,56,4,2024-02-25,"Works well, minor issues."
+292,31,160,3,2024-03-02,Does the job but could be better.
+293,13,244,2,2024-03-07,
+294,28,82,3,2024-03-08,
+295,14,149,4,2024-03-09,Very good overall.
+296,3,197,5,2024-03-10,"Perfect gift, highly recommend."
+297,50,82,5,2024-03-10,
+298,6,198,4,2024-03-11,"Works well, minor issues."
+299,16,47,3,2024-03-11,Does the job but could be better.
+300,23,141,3,2024-03-11,"It's okay, nothing special."
+301,4,241,5,2024-03-12,Exceeded my expectations.
+302,2,165,2,2024-03-13,Stopped working after a few weeks.
+303,57,160,4,2024-03-13,Happy with this purchase.
+304,41,175,4,2024-03-14,
+305,56,61,4,2024-03-16,"Works well, minor issues."
+306,25,49,5,2024-03-16,
+307,57,165,4,2024-03-16,
+308,36,13,2,2024-03-24,Disappointed with the quality.
+309,28,208,5,2024-03-25,
+310,46,175,5,2024-03-29,
+311,57,15,4,2024-03-29,
+312,31,13,3,2024-03-29,Average quality.
+313,14,48,4,2024-04-03,"Works well, minor issues."
+314,18,226,4,2024-04-04,Solid product for the price.
+315,41,236,4,2024-04-04,"Works well, minor issues."
+316,47,57,2,2024-04-04,Stopped working after a few weeks.
+317,9,149,5,2024-04-04,"Five stars, fast delivery too."
+318,44,252,3,2024-04-05,
+319,60,122,4,2024-04-07,"Works well, minor issues."
+320,36,236,3,2024-04-09,Average quality.
+321,38,172,5,2024-04-13,
+322,30,211,3,2024-04-14,"It's okay, nothing special."
+323,51,115,5,2024-04-15,Exceeded my expectations.
+324,29,121,2,2024-04-15,
+325,21,181,4,2024-04-15,Very good overall.
+326,53,193,4,2024-04-17,
+327,41,144,5,2024-04-19,
+328,23,109,4,2024-04-19,"Works well, minor issues."
+329,40,130,4,2024-04-19,
+330,19,243,5,2024-04-20,"Perfect gift, highly recommend."
+331,5,61,5,2024-04-20,
+332,24,231,4,2024-04-21,Happy with this purchase.
+333,33,139,4,2024-04-22,Happy with this purchase.
+334,17,76,2,2024-04-23,Disappointed with the quality.
+335,55,260,1,2024-04-23,Waste of money.
+336,58,8,3,2024-04-23,"It's okay, nothing special."
+337,28,222,5,2024-04-25,"Five stars, fast delivery too."
+338,31,155,2,2024-04-25,Not as described.
+339,60,149,4,2024-04-28,Very good overall.
+340,50,8,3,2024-04-28,"It's okay, nothing special."
+341,18,196,4,2024-04-28,Solid product for the price.
+342,2,222,4,2024-04-29,
+343,51,37,3,2024-05-01,Does the job but could be better.
+344,56,5,4,2024-05-03,"Works well, minor issues."
+345,26,193,5,2024-05-04,Exceeded my expectations.
+346,54,94,4,2024-05-05,Solid product for the price.
+347,9,87,5,2024-05-06,Absolutely love it!
+348,2,181,5,2024-05-08,Absolutely love it!
+349,20,131,3,2024-05-10,
+350,19,8,4,2024-05-10,
+351,50,83,4,2024-05-13,
+352,51,126,4,2024-05-13,
+353,40,52,4,2024-05-14,
+354,5,149,5,2024-05-14,"Five stars, fast delivery too."
+355,18,209,4,2024-05-14,
+356,46,127,5,2024-05-16,"Great quality, would buy again."
+357,47,37,4,2024-05-18,Solid product for the price.
+358,54,159,2,2024-05-21,
+359,28,142,4,2024-05-21,Very good overall.
+360,6,103,3,2024-05-23,Average quality.
+361,56,188,5,2024-05-24,"Perfect gift, highly recommend."
+362,25,254,4,2024-05-24,
+363,2,5,5,2024-05-28,
+364,15,5,4,2024-05-29,
+365,50,84,3,2024-05-31,
+366,33,188,3,2024-06-01,"It's okay, nothing special."
+367,11,89,4,2024-06-02,"Works well, minor issues."
+368,42,5,3,2024-06-02,"It's okay, nothing special."
+369,23,249,4,2024-06-02,"Works well, minor issues."
+370,15,83,3,2024-06-04,Average quality.
+371,54,196,5,2024-06-06,"Great quality, would buy again."
+372,7,83,2,2024-06-06,Disappointed with the quality.
+373,27,103,5,2024-06-08,Exceeded my expectations.
+374,23,87,4,2024-06-11,
+375,14,95,4,2024-06-12,
+376,2,83,5,2024-06-12,Absolutely love it!
+377,42,76,5,2024-06-13,
+378,12,243,5,2024-06-15,"Great quality, would buy again."
+379,27,83,5,2024-06-15,
+380,2,136,5,2024-06-16,"Five stars, fast delivery too."
+381,14,73,3,2024-06-16,
+382,38,67,3,2024-06-17,Average quality.
+383,50,37,3,2024-06-19,Does the job but could be better.
+384,38,6,5,2024-06-19,Exceeded my expectations.
+385,54,78,5,2024-06-24,"Great quality, would buy again."
+386,54,4,2,2024-06-25,
+387,55,252,3,2024-06-25,"It's okay, nothing special."
+388,47,100,3,2024-06-27,Does the job but could be better.
+389,34,137,5,2024-06-29,Exceeded my expectations.
+390,34,5,3,2024-07-03,"It's okay, nothing special."
+391,20,214,4,2024-07-03,Happy with this purchase.
+392,56,223,3,2024-07-04,"It's okay, nothing special."
+393,4,249,5,2024-07-04,"Perfect gift, highly recommend."
+394,8,83,5,2024-07-05,Exceeded my expectations.
+395,17,150,4,2024-07-05,Happy with this purchase.
+396,8,98,4,2024-07-06,Solid product for the price.
+397,11,236,2,2024-07-10,
+398,54,249,4,2024-07-10,"Works well, minor issues."
+399,32,142,2,2024-07-10,Disappointed with the quality.
+400,6,202,5,2024-07-11,
+401,1,137,5,2024-07-13,
+402,33,89,5,2024-07-13,
+403,47,26,5,2024-07-14,
+404,58,21,4,2024-07-14,"Works well, minor issues."
+405,8,27,4,2024-07-15,
+406,7,93,1,2024-07-16,Waste of money.
+407,38,201,5,2024-07-17,"Five stars, fast delivery too."
+408,2,116,5,2024-07-18,Exceeded my expectations.
+409,22,89,3,2024-07-18,Does the job but could be better.
+410,37,127,3,2024-07-19,Average quality.
+411,4,93,4,2024-07-21,
+412,32,249,3,2024-07-21,"It's okay, nothing special."
+413,24,62,3,2024-07-21,"It's okay, nothing special."
+414,21,146,5,2024-07-21,"Great quality, would buy again."
+415,5,146,4,2024-07-21,Solid product for the price.
+416,37,105,3,2024-07-22,
+417,1,192,5,2024-07-24,"Perfect gift, highly recommend."
+418,26,142,2,2024-07-25,Stopped working after a few weeks.
+419,12,121,5,2024-07-28,Exceeded my expectations.
+420,57,222,5,2024-07-29,Exceeded my expectations.
+421,21,62,5,2024-07-29,
+422,28,191,4,2024-07-31,
+423,39,129,4,2024-08-04,"Works well, minor issues."
+424,1,222,5,2024-08-05,Exceeded my expectations.
+425,43,198,4,2024-08-05,Solid product for the price.
+426,21,103,4,2024-08-06,
+427,30,121,4,2024-08-06,"Works well, minor issues."
+428,38,46,5,2024-08-07,Absolutely love it!
+429,43,83,3,2024-08-07,
+430,30,105,2,2024-08-09,Stopped working after a few weeks.
+431,5,140,5,2024-08-09,"Perfect gift, highly recommend."
+432,22,214,4,2024-08-10,Happy with this purchase.
+433,4,149,5,2024-08-10,
+434,32,149,4,2024-08-12,Solid product for the price.
+435,5,209,4,2024-08-12,
+436,43,21,5,2024-08-12,
+437,36,230,3,2024-08-13,Does the job but could be better.
+438,29,59,2,2024-08-13,Not as described.
+439,47,131,4,2024-08-14,Very good overall.
+440,41,28,4,2024-08-15,
+441,17,81,3,2024-08-16,
+442,51,224,5,2024-08-16,"Great quality, would buy again."
+443,29,45,3,2024-08-17,
+444,5,5,2,2024-08-17,Not as described.
+445,45,103,3,2024-08-19,"It's okay, nothing special."
+446,42,21,3,2024-08-21,"It's okay, nothing special."
+447,38,7,4,2024-08-22,Very good overall.
+448,3,93,5,2024-08-26,Absolutely love it!
+449,13,172,2,2024-08-29,
+450,37,165,5,2024-08-29,Absolutely love it!
+451,42,80,3,2024-08-29,"It's okay, nothing special."
+452,57,94,3,2024-08-30,
+453,15,89,3,2024-08-31,
+454,57,83,5,2024-08-31,Absolutely love it!
+455,38,45,5,2024-09-01,"Five stars, fast delivery too."
+456,12,75,3,2024-09-02,
+457,42,168,3,2024-09-02,Does the job but could be better.
+458,3,133,5,2024-09-02,Exceeded my expectations.
+459,11,62,3,2024-09-03,
+460,26,222,4,2024-09-04,Very good overall.
+461,43,45,5,2024-09-04,
+462,51,145,5,2024-09-05,
+463,50,94,4,2024-09-05,Happy with this purchase.
+464,24,249,4,2024-09-07,Very good overall.
+465,40,45,5,2024-09-08,
+466,35,48,2,2024-09-09,Stopped working after a few weeks.
+467,43,51,5,2024-09-10,"Five stars, fast delivery too."
+468,38,105,5,2024-09-12,
+469,27,52,4,2024-09-13,
+470,54,230,5,2024-09-13,
+471,4,51,5,2024-09-15,
+472,30,83,2,2024-09-16,Disappointed with the quality.
+473,30,75,3,2024-09-18,Average quality.
+474,29,48,3,2024-09-18,Does the job but could be better.
+475,32,80,2,2024-09-19,Not as described.
+476,11,224,4,2024-09-20,Solid product for the price.
+477,12,25,4,2024-09-20,
+478,30,159,2,2024-09-21,
+479,36,75,4,2024-09-22,Solid product for the price.
+480,35,232,3,2024-09-22,"It's okay, nothing special."
+481,21,75,3,2024-09-24,"It's okay, nothing special."
+482,43,181,5,2024-09-24,Exceeded my expectations.
+483,22,141,4,2024-09-26,"Works well, minor issues."
+484,46,220,5,2024-09-29,Exceeded my expectations.
+485,35,242,1,2024-10-05,"Terrible, requesting a refund."
+486,3,236,4,2024-10-05,
+487,28,225,3,2024-10-06,Does the job but could be better.
+488,38,25,5,2024-10-07,Absolutely love it!
+489,42,45,4,2024-10-09,
+490,39,25,2,2024-10-10,Disappointed with the quality.
+491,54,67,3,2024-10-10,
+492,15,184,5,2024-10-11,"Great quality, would buy again."
+493,17,80,3,2024-10-12,Does the job but could be better.
+494,17,67,3,2024-10-12,
+495,31,258,3,2024-10-13,Does the job but could be better.
+496,46,94,3,2024-10-15,"It's okay, nothing special."
+497,7,5,3,2024-10-16,"It's okay, nothing special."
+498,38,249,5,2024-10-17,
+499,1,116,4,2024-10-18,Happy with this purchase.
+500,11,83,4,2024-10-18,
+501,31,202,3,2024-10-20,Average quality.
+502,2,139,4,2024-10-20,"Works well, minor issues."
+503,6,83,3,2024-10-21,"It's okay, nothing special."
+504,39,28,1,2024-10-21,
+505,20,216,4,2024-10-21,
+506,27,54,5,2024-10-22,
+507,56,139,2,2024-10-22,Disappointed with the quality.
+508,55,202,4,2024-10-22,Solid product for the price.
+509,5,54,5,2024-10-23,Absolutely love it!
+510,23,104,5,2024-10-23,Absolutely love it!
+511,19,258,4,2024-10-23,
+512,14,83,3,2024-10-24,"It's okay, nothing special."
+513,43,117,5,2024-10-28,"Perfect gift, highly recommend."
+514,41,244,5,2024-10-29,Absolutely love it!
+515,58,150,2,2024-10-29,
+516,2,191,4,2024-10-30,Happy with this purchase.
+517,24,258,2,2024-10-31,Not as described.
+518,33,251,5,2024-11-01,Absolutely love it!
+519,43,43,3,2024-11-02,"It's okay, nothing special."
+520,17,83,3,2024-11-03,Does the job but could be better.
+521,45,202,3,2024-11-04,"It's okay, nothing special."
+522,16,105,4,2024-11-05,"Works well, minor issues."
+523,17,16,3,2024-11-05,
+524,2,189,4,2024-11-06,Happy with this purchase.
+525,29,157,4,2024-11-06,
+526,1,184,5,2024-11-07,
+527,40,243,5,2024-11-10,"Five stars, fast delivery too."
+528,43,245,4,2024-11-11,"Works well, minor issues."
+529,41,16,4,2024-11-12,Very good overall.
+530,33,83,3,2024-11-14,"It's okay, nothing special."
+531,53,230,5,2024-11-15,Absolutely love it!
+532,1,142,5,2024-11-16,"Great quality, would buy again."
+533,39,245,4,2024-11-17,Happy with this purchase.
+534,22,227,3,2024-11-19,
+535,57,245,5,2024-11-20,"Five stars, fast delivery too."
+536,39,109,3,2024-11-20,
+537,32,87,3,2024-11-22,"It's okay, nothing special."
+538,7,74,4,2024-11-22,Very good overall.
+539,30,74,2,2024-11-22,Disappointed with the quality.
+540,36,96,2,2024-11-23,Not as described.
+541,45,245,4,2024-11-25,"Works well, minor issues."
+542,56,240,4,2024-11-26,Very good overall.
+543,11,50,4,2024-11-26,"Works well, minor issues."
+544,55,227,4,2024-11-27,Solid product for the price.
+545,31,9,2,2024-11-29,
+546,43,232,5,2024-11-30,Exceeded my expectations.
+547,53,83,4,2024-11-30,Solid product for the price.
+548,9,123,4,2024-12-01,"Works well, minor issues."
+549,43,236,5,2024-12-01,Absolutely love it!
+550,30,97,3,2024-12-02,"It's okay, nothing special."
+551,1,230,5,2024-12-04,Absolutely love it!
+552,23,9,4,2024-12-05,Happy with this purchase.
+553,58,170,4,2024-12-05,Happy with this purchase.
+554,42,236,5,2024-12-07,Absolutely love it!
+555,37,204,4,2024-12-08,Very good overall.
+556,13,59,2,2024-12-10,Stopped working after a few weeks.
+557,46,83,4,2024-12-10,Solid product for the price.
+558,47,125,5,2024-12-11,"Perfect gift, highly recommend."
+559,15,136,3,2024-12-12,Average quality.
+560,16,94,5,2024-12-12,"Five stars, fast delivery too."
+561,21,98,5,2024-12-13,Exceeded my expectations.
+562,31,127,2,2024-12-13,Stopped working after a few weeks.
+563,57,127,1,2024-12-15,Waste of money.
+564,50,12,4,2024-12-15,Solid product for the price.
+565,40,83,5,2024-12-16,Absolutely love it!
+566,28,94,4,2024-12-17,
+567,17,167,4,2024-12-17,
+568,35,45,3,2024-12-20,
+569,45,22,2,2024-12-20,
+570,40,94,5,2024-12-21,"Great quality, would buy again."
+571,45,132,4,2024-12-21,Very good overall.
+572,32,236,3,2024-12-21,"It's okay, nothing special."
+573,48,165,3,2024-12-22,Average quality.
+574,23,144,4,2024-12-22,"Works well, minor issues."
+575,32,103,2,2024-12-23,Not as described.
+576,51,243,5,2024-12-24,
+577,56,76,3,2024-12-24,"It's okay, nothing special."
+578,8,52,5,2024-12-25,Exceeded my expectations.
+579,30,150,2,2024-12-26,Stopped working after a few weeks.
+580,4,156,5,2024-12-27,"Five stars, fast delivery too."
+581,24,232,1,2024-12-27,
+582,3,141,5,2024-12-27,
+583,20,138,3,2024-12-29,"It's okay, nothing special."
+584,48,113,3,2024-12-30,Average quality.
+585,30,149,2,2024-12-30,Disappointed with the quality.

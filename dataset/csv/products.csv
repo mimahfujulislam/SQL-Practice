@@ -1,0 +1,61 @@
+product_id,product_name,category_id,supplier_id,unit_price,cost_price,stock_quantity,launch_date,is_discontinued
+1,Wireless Noise-Cancelling Headphones,1,1,199.99,108.44,71,2022-03-30,false
+2,Bluetooth Portable Speaker,1,1,79.99,48.50,147,2020-06-27,false
+3,USB-C Fast Charger 65W,1,2,39.99,24.36,9,2020-03-22,false
+4,Mechanical Gaming Keyboard,1,2,129.99,80.77,14,2020-02-27,false
+5,Wireless Ergonomic Mouse,1,2,49.99,26.35,11,2019-04-30,false
+6,27-inch 4K Monitor,1,1,349.99,214.65,12,2020-10-31,false
+7,Smart Fitness Watch,1,1,249.00,132.21,6,2020-10-10,false
+8,Wireless Earbuds Pro,1,1,149.99,92.24,313,2024-02-05,false
+9,1TB Portable SSD,1,2,109.99,66.36,585,2022-06-10,false
+10,HD Webcam 1080p,1,2,69.99,43.60,0,2020-04-28,true
+11,Stainless Steel Cookware Set,2,4,189.00,97.35,454,2020-02-20,false
+12,Electric Kettle 1.7L,2,4,44.99,21.96,512,2022-07-01,false
+13,Cast Iron Skillet 12-inch,2,4,39.50,25.43,447,2019-09-28,false
+14,Air Fryer 5.5L,2,3,119.99,53.45,374,2019-12-22,false
+15,Memory Foam Pillow,2,3,34.99,17.88,272,2019-06-16,false
+16,Bamboo Cutting Board Set,2,3,29.99,17.29,13,2021-09-14,false
+17,Espresso Machine,2,4,299.00,149.10,8,2019-10-06,false
+18,Cotton Bath Towel Set,2,3,49.99,31.19,0,2019-12-27,true
+19,The Data Detective's Handbook,3,5,24.99,16.02,446,2020-10-17,false
+20,SQL for Analysts: A Practical Guide,3,5,39.99,20.72,2,2022-07-21,false
+21,The Silent Orchard (Novel),3,5,16.99,7.69,2,2020-03-06,false
+22,Mindful Leadership,3,5,21.50,12.29,214,2019-12-05,false
+23,Cooking Through the Seasons,3,5,32.00,20.19,0,2022-05-01,false
+24,Python Projects for Beginners,3,5,34.99,21.05,3,2019-01-01,false
+25,The Last Lighthouse (Novel),3,5,14.99,6.70,0,2022-07-03,true
+26,Yoga Mat Premium 6mm,4,7,39.99,23.24,6,2020-03-06,false
+27,Adjustable Dumbbell Pair,4,7,229.00,114.86,354,2021-07-18,false
+28,Insulated Water Bottle 1L,4,6,27.99,15.02,73,2021-05-06,false
+29,2-Person Camping Tent,4,6,159.99,75.39,11,2020-01-03,false
+30,Trail Running Shoes,4,7,119.00,60.36,364,2019-01-06,false
+31,Resistance Band Set,4,7,24.99,11.89,32,2021-08-09,false
+32,Hiking Backpack 40L,4,6,89.99,49.72,265,2022-02-06,false
+33,Vitamin C Face Serum,5,8,29.99,19.04,2,2021-06-01,false
+34,Hydrating Night Cream,5,8,34.50,17.52,61,2020-05-31,false
+35,Electric Toothbrush,5,12,59.99,39.93,10,2022-06-10,false
+36,Argan Oil Shampoo,5,8,18.99,9.77,5,2022-07-27,false
+37,Men's Grooming Kit,5,12,44.99,26.61,79,2019-02-23,false
+38,Mineral Sunscreen SPF 50,5,8,22.00,14.21,6,2024-03-07,false
+39,Hair Dryer Ionic 1800W,5,12,79.00,47.68,13,2020-06-28,false
+40,Strategy Board Game: Empires,6,9,49.99,27.68,378,2020-02-12,false
+41,1000-Piece Jigsaw Puzzle,6,9,19.99,9.29,94,2022-08-13,false
+42,Remote Control Racing Car,6,9,64.99,33.33,123,2022-07-29,false
+43,Building Blocks Starter Kit,6,9,39.99,22.01,111,2020-04-12,false
+44,Family Card Game Night,6,9,14.99,8.12,0,2020-09-24,true
+45,STEM Robotics Kit,6,2,89.99,60.26,480,2024-07-25,false
+46,Ergonomic Office Chair,7,10,279.00,135.48,361,2022-08-26,false
+47,Standing Desk Converter,7,10,189.99,112.02,4,2020-08-06,false
+48,Gel Pen Set (24 pack),7,10,12.99,7.51,119,2020-08-30,false
+49,Hardcover Notebook A5,7,10,15.50,10.39,0,2021-09-09,true
+50,Desk Organizer Bamboo,7,,26.99,13.90,536,2019-03-05,false
+51,LED Desk Lamp,7,3,42.00,18.75,10,2022-06-07,false
+52,Wireless Label Printer,7,2,99.99,57.04,493,2024-12-27,false
+53,Single-Origin Coffee Beans 1kg,8,11,32.99,21.93,69,2021-06-08,false
+54,Organic Green Tea (100 bags),8,11,14.99,7.33,45,2021-08-04,false
+55,Dark Chocolate Gift Box,8,,24.99,15.37,536,2022-04-21,false
+56,Extra Virgin Olive Oil 1L,8,11,19.99,9.25,4,2022-08-24,false
+57,Mixed Nuts Variety Pack,8,,17.49,8.89,160,2020-11-03,false
+58,Raw Wildflower Honey 500g,8,11,12.99,6.75,63,2022-03-12,false
+59,Gourmet Spice Collection,8,12,39.00,25.30,529,2024-12-30,false
+60,Matcha Powder Ceremonial Grade,8,11,28.50,12.90,162,2024-03-05,false

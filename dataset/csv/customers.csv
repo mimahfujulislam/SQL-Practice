@@ -1,0 +1,261 @@
+customer_id,first_name,last_name,email,phone,gender,date_of_birth,city,state,country,signup_date,loyalty_tier
+1,Chloe,Rodriguez,chloe.rodriguez@example.org,+1 568 572 6693,F,1995-03-08,Calgary,AB,Canada,2024-10-23,
+2,Isla,Evans,isla.evans@example.net,+44 572 261 2058,F,2004-06-22,Edinburgh,,UK,2021-07-06,Bronze
+3,James,Walker,james.walker@example.com,+49 873 865 2336,M,1962-05-14,Frankfurt,,Germany,2024-04-18,Gold
+4,Clara,Scott,clara.scott@example.net,+91 793 157 4457,F,2003-06-04,Delhi,Delhi,India,2023-09-09,Bronze
+5,William,White,william.white@example.net,+1 354 154 6727,,,San Francisco,CA,USA,2021-11-19,
+6,Zoe,Rodriguez,zoe.rodriguez@example.com,+1 853 369 7444,F,,Chicago,IL,USA,2021-05-17,
+7,Felix,Baker,felix.baker@example.com,+1 825 561 6366,M,,Vancouver,BC,Canada,2024-06-17,Bronze
+8,Zoe,Gupta,zoe.gupta@mail.example.com,+1 605 608 8419,F,1958-12-19,Los Angeles,CA,USA,2024-04-04,Gold
+9,Ava,Fischer,ava.fischer@example.net,+91 748 970 6918,F,,Mumbai,Maharashtra,India,2024-05-10,Silver
+10,Nora,Hall,nora.hall@mail.example.com,+91 584 612 5216,F,1956-08-29,Delhi,Delhi,India,2022-06-22,Gold
+11,Chloe,Patel,chloe.patel@example.com,+49 476 161 2754,F,1975-07-30,Munich,,Germany,2022-06-13,
+12,Liam,Schmidt,liam.schmidt@example.com,+61 772 274 2771,M,1956-02-25,Brisbane,QLD,Australia,2024-08-13,Bronze
+13,Zoe,King,zoe.king@example.org,+49 560 372 9957,F,,Berlin,,Germany,2023-09-06,Bronze
+14,Arjun,White,arjun.white@mail.example.com,,M,1975-07-27,Los Angeles,CA,USA,2021-03-24,Gold
+15,Daniel,Singh,daniel.singh@example.org,+91 618 736 2283,M,1992-06-19,Bengaluru,Karnataka,India,2024-01-29,Bronze
+16,Emily,Becker,emily.becker@example.net,+49 358 591 1326,F,1966-07-21,Munich,,Germany,2022-11-27,Gold
+17,Samuel,Campbell,samuel.campbell@mail.example.com,+91 785 752 2934,M,2003-09-18,Bengaluru,Karnataka,India,2021-05-31,Bronze
+18,Lena,Martin,lena.martin@example.org,,F,1996-04-21,Los Angeles,CA,USA,2022-09-12,Bronze
+19,Meera,Roy,meera.roy@mail.example.com,+1 787 427 9586,F,1970-07-10,Calgary,AB,Canada,2024-12-24,Silver
+20,Emma,Garcia,emma.garcia@example.com,+1 366 806 5486,F,2005-12-26,Montreal,QC,Canada,2024-08-13,Bronze
+21,Zoe,Harris,zoe.harris@mail.example.com,+1 507 445 1269,F,1973-01-10,Toronto,ON,Canada,2023-07-28,Silver
+22,William,Martin,william.martin@mail.example.com,+1 714 836 6601,M,1968-10-02,Denver,CO,USA,2022-07-08,Platinum
+23,Meera,Reddy,meera.reddy@example.org,+1 463 508 3476,F,2003-01-07,Vancouver,BC,Canada,2021-12-01,Silver
+24,Mason,Kelly,mason.kelly@mail.example.com,,M,1958-11-21,Boston,MA,USA,2021-10-19,
+25,Liam,Anderson,liam.anderson@example.com,+44 391 973 2940,M,1956-06-03,Manchester,,UK,2024-07-25,Platinum
+26,Ryan,Mitchell,ryan.mitchell@mail.example.com,+1 512 851 6779,M,1980-02-21,Vancouver,BC,Canada,2022-06-13,Gold
+27,Lena,Thompson,lena.thompson@mail.example.com,,F,1966-03-17,Vancouver,BC,Canada,2023-08-18,Silver
+28,Lily,Müller,lily.muller@example.org,,F,1961-08-05,Austin,TX,USA,2021-01-27,
+29,Max,Reddy,max.reddy@example.net,+44 631 320 1812,M,1960-05-09,Edinburgh,,UK,2021-11-18,Bronze
+30,Priya,Young,priya.young@example.org,,F,1977-10-04,Hyderabad,Telangana,India,2024-06-12,Gold
+31,William,Roberts,william.roberts@mail.example.com,+1 526 546 7449,M,,New York,NY,USA,2022-11-17,Silver
+32,Lucas,Edwards,lucas.edwards@example.net,+49 434 117 7233,M,1988-10-12,Berlin,,Germany,2021-03-04,Bronze
+33,Jonas,Roberts,jonas.roberts@example.org,+44 944 383 3216,M,1955-08-17,London,,UK,2024-03-21,Bronze
+34,Emma,Fischer,emma.fischer@example.org,+1 827 346 9279,F,2000-03-23,New York,NY,USA,2023-03-18,
+35,Jonas,Taylor,jonas.taylor@example.net,+91 820 726 1973,M,2000-02-02,Delhi,Delhi,India,2024-12-19,
+36,Chloe,Wilson,chloe.wilson@example.com,,F,1962-02-22,Austin,TX,USA,2024-08-10,Gold
+37,Matthew,Hall,matthew.hall@mail.example.com,+44 675 212 7251,M,1967-09-10,London,,UK,2022-01-25,
+38,Freya,Roy,freya.roy@example.com,+1 505 503 1357,F,1987-03-30,Houston,TX,USA,2024-07-31,Silver
+39,Olivia,Smith,olivia.smith@example.org,+61 648 131 3063,F,2002-01-24,Brisbane,QLD,Australia,2024-12-24,Bronze
+40,Harry,Kelly,harry.kelly@mail.example.com,+1 234 870 1066,M,1960-03-10,Houston,TX,USA,2024-03-20,
+41,Ryan,Lee,ryan.lee@example.com,+91 660 143 3793,M,1996-11-19,Delhi,Delhi,India,2024-08-24,
+42,Henry,Hall,henry.hall@mail.example.com,+1 535 821 6433,,1981-05-16,New York,NY,USA,2022-10-17,Platinum
+43,Sophia,Baker,sophia.baker@example.com,+1 559 858 7953,F,1981-02-13,Miami,FL,USA,2024-04-17,Bronze
+44,Liam,Kelly,liam.kelly@mail.example.com,+91 211 166 2346,M,,Delhi,Delhi,India,2022-11-05,Gold
+45,Clara,Hughes,clara.hughes@example.com,+1 950 173 2754,F,1957-08-29,New York,NY,USA,2023-07-15,Bronze
+46,Thomas,Smith,thomas.smith@example.com,+49 754 545 8705,,1987-10-26,Frankfurt,,Germany,2022-02-27,Silver
+47,Noah,Young,noah.young@mail.example.com,,M,1971-03-08,Los Angeles,CA,USA,2023-06-28,
+48,Rohan,Scott,rohan.scott@mail.example.com,+1 601 158 6753,M,1978-06-21,Los Angeles,CA,USA,2021-08-12,Bronze
+49,Lucas,Smith,lucas.smith@example.net,+91 580 574 9482,M,2001-04-29,Bengaluru,Karnataka,India,2023-09-15,
+50,William,Evans,william.evans@mail.example.com,+1 313 417 8508,M,1991-02-08,Seattle,WA,USA,2024-09-16,Bronze
+51,Jack,Clark,jack.clark@example.org,+1 241 440 9969,,1985-06-12,Los Angeles,CA,USA,2024-03-22,
+52,Samuel,King,samuel.king@example.net,+1 320 843 8012,M,1986-08-21,Miami,FL,USA,2021-08-21,Gold
+53,Arjun,Walker,arjun.walker@mail.example.com,+49 436 466 7113,M,1955-11-30,Munich,,Germany,2023-01-10,Bronze
+54,Leon,White,leon.white@mail.example.com,+1 352 976 5027,M,1955-12-12,Miami,FL,USA,2024-08-08,
+55,Felix,Nair,felix.nair@example.org,+1 571 753 4451,M,1969-04-11,Seattle,WA,USA,2024-10-29,Gold
+56,Ryan,Anderson,ryan.anderson@example.net,+1 965 549 2982,M,1982-01-12,Austin,TX,USA,2022-03-23,Bronze
+57,William,King,william.king@example.net,+44 525 779 1404,M,1964-01-04,London,,UK,2022-03-14,
+58,Vikram,Wagner,vikram.wagner@example.com,+49 283 344 6554,M,1980-05-31,Berlin,,Germany,2024-10-11,
+59,Aisha,Edwards,aisha.edwards@example.org,,F,1997-10-10,Los Angeles,CA,USA,2021-04-11,Gold
+60,Ananya,Walker,ananya.walker@example.net,+1 867 871 7197,F,1977-07-14,Los Angeles,CA,USA,2021-01-20,Bronze
+61,Clara,Wilson,clara.wilson@mail.example.com,,F,1981-05-30,London,,UK,2023-05-25,Silver
+62,Henry,Brown,henry.brown@mail.example.com,+1 783 456 8085,M,1958-05-29,Montreal,QC,Canada,2024-06-16,
+63,Emma,Edwards,emma.edwards@mail.example.com,+91 906 814 3079,F,1998-06-12,Hyderabad,Telangana,India,2024-07-25,Bronze
+64,Ethan,White,ethan.white@example.org,+91 398 899 7899,M,2004-11-24,Mumbai,Maharashtra,India,2021-01-03,
+65,Henry,Baker,henry.baker@example.org,+1 450 673 5927,M,1972-04-30,Miami,FL,USA,2024-01-28,Silver
+66,Lucas,King,lucas.king@example.com,+1 389 335 7204,M,1982-07-30,Houston,TX,USA,2022-05-01,Bronze
+67,Leon,Singh,leon.singh@mail.example.com,+91 405 626 7043,M,1978-10-05,Pune,Maharashtra,India,2023-03-02,
+68,Emily,Nguyen,emily.nguyen@example.net,+1 305 212 7555,F,1964-04-12,Boston,MA,USA,2023-07-18,Bronze
+69,Ananya,White,ananya.white@example.org,+1 683 249 3160,F,1989-02-26,Austin,TX,USA,2023-12-13,
+70,Benjamin,Lee,benjamin.lee@example.com,,M,1973-07-21,Seattle,WA,USA,2023-04-12,
+71,James,Becker,james.becker@example.com,+61 959 676 5716,M,,Perth,WA,Australia,2023-10-02,Gold
+72,Lily,Young,lily.young@example.com,+1 888 220 8165,F,1999-08-26,Denver,CO,USA,2022-09-19,Silver
+73,Amelia,Roberts,amelia.roberts@mail.example.com,+1 678 554 1117,,1963-12-27,Chicago,IL,USA,2021-09-09,Silver
+74,Nora,Taylor,nora.taylor@mail.example.com,,F,1988-06-03,Vancouver,BC,Canada,2021-01-04,Gold
+75,Isla,Walker,isla.walker@example.org,,F,,London,,UK,2024-04-30,Bronze
+76,Jack,Martin,jack.martin@mail.example.com,,M,1986-07-01,Perth,WA,Australia,2024-01-23,Bronze
+77,Sara,Roy,sara.roy@example.com,+1 313 209 2565,F,1957-04-19,Houston,TX,USA,2023-06-14,Gold
+78,Lucas,Weber,lucas.weber@example.com,+49 879 200 7780,M,2005-05-30,Munich,,Germany,2022-02-10,Silver
+79,Mason,Wilson,mason.wilson@example.com,,M,1996-10-30,Perth,WA,Australia,2022-10-02,
+80,Amelia,Clark,amelia.clark@example.net,,F,1971-01-25,London,,UK,2023-05-01,Bronze
+81,Amelia,Clark,amelia.clark@mail.example.com,+49 382 890 5287,F,1963-11-06,Munich,,Germany,2024-04-14,Silver
+82,Freya,Reddy,freya.reddy@mail.example.com,+1 631 702 2640,F,1959-08-26,Houston,TX,USA,2022-01-23,Platinum
+83,Noah,Reddy,noah.reddy@example.org,,M,1959-03-30,Montreal,QC,Canada,2024-04-12,Bronze
+84,Daniel,Martin,daniel.martin@example.org,+49 389 725 2193,M,,Munich,,Germany,2024-04-19,
+85,Daniel,Fischer,daniel.fischer@example.net,+1 267 540 6216,M,1968-01-28,New York,NY,USA,2024-07-19,Silver
+86,Sophia,O'Brien,sophia.obrien@example.com,,F,2001-03-23,Boston,MA,USA,2024-07-04,Gold
+87,Amelia,Baker,amelia.baker@example.org,,F,1975-12-17,San Francisco,CA,USA,2023-07-06,Silver
+88,Ella,O'Brien,ella.obrien@example.com,+91 539 744 2568,F,1972-09-07,Pune,Maharashtra,India,2024-01-07,Gold
+89,Max,Johnson,max.johnson@example.com,,M,,Edinburgh,,UK,2023-11-11,Bronze
+90,Benjamin,Gagnon,benjamin.gagnon@mail.example.com,+1 231 745 7287,M,2004-02-11,Vancouver,BC,Canada,2021-06-21,Silver
+91,Grace,Wilson,grace.wilson@example.org,+1 216 778 1605,F,1984-03-19,Miami,FL,USA,2024-06-09,Bronze
+92,Liam,Harris,liam.harris@example.net,+49 609 644 9038,M,1959-01-18,Berlin,,Germany,2023-05-29,Bronze
+93,Benjamin,Hoffmann,benjamin.hoffmann@mail.example.com,+44 957 652 1153,M,1978-04-10,Birmingham,,UK,2022-06-30,Silver
+94,Grace,Tremblay,grace.tremblay@mail.example.com,+1 856 462 1771,F,,Miami,FL,USA,2023-03-02,Bronze
+95,Jonas,Harris,jonas.harris@example.com,,M,1963-12-09,San Francisco,CA,USA,2023-09-16,Silver
+96,Ava,Hall,ava.hall@mail.example.com,+1 584 894 2987,F,,Montreal,QC,Canada,2022-04-19,Gold
+97,Mason,Sharma,mason.sharma@example.com,+1 924 684 5417,M,1968-11-14,Boston,MA,USA,2021-02-11,Silver
+98,Freya,Lopez,freya.lopez@example.net,+49 912 743 5606,F,1961-09-16,Frankfurt,,Germany,2023-01-28,Bronze
+99,Oliver,Kelly,oliver.kelly@mail.example.com,+91 658 392 1168,M,1968-08-29,Delhi,Delhi,India,2022-08-23,Bronze
+100,Ruby,Gagnon,ruby.gagnon@example.com,+1 282 929 8885,F,1991-06-08,Vancouver,BC,Canada,2024-03-18,Bronze
+101,Ananya,Reddy,ananya.reddy@example.net,+1 652 979 2542,F,1961-02-08,Toronto,ON,Canada,2024-12-10,Gold
+102,Hannah,Wilson,hannah.wilson@example.com,+91 327 504 7610,F,1973-06-29,Mumbai,Maharashtra,India,2024-07-28,Bronze
+103,Daniel,Lewis,daniel.lewis@mail.example.com,+1 594 216 6744,M,,Vancouver,BC,Canada,2023-07-26,Bronze
+104,Isla,Roberts,isla.roberts@example.com,,F,,Brisbane,QLD,Australia,2021-02-23,Silver
+105,Priya,Campbell,priya.campbell@example.org,+44 375 650 4208,,1996-12-04,Edinburgh,,UK,2023-06-13,Bronze
+106,Ananya,Fischer,ananya.fischer@example.org,+61 761 222 1434,F,1980-12-22,Perth,WA,Australia,2022-04-29,
+107,Freya,Harris,freya.harris@example.org,+91 461 633 5532,F,1968-03-25,Mumbai,Maharashtra,India,2024-08-26,Bronze
+108,Ryan,Martin,ryan.martin@example.com,+1 472 605 3761,M,1996-09-15,San Francisco,CA,USA,2024-05-23,Platinum
+109,Hannah,Wilson,hannah.wilson@example.org,,F,1977-11-18,Houston,TX,USA,2024-03-10,Bronze
+110,Felix,Young,felix.young@mail.example.com,+44 277 715 8751,M,2001-09-23,Birmingham,,UK,2024-10-13,Bronze
+111,Benjamin,Gagnon,benjamin.gagnon2@example.org,+1 738 963 7538,M,1988-03-16,Houston,TX,USA,2021-12-11,
+112,Lily,King,lily.king@example.org,+1 654 392 4460,,1976-08-14,Chicago,IL,USA,2024-03-05,Bronze
+113,Felix,Brown,felix.brown@example.net,+91 679 510 6388,M,2002-05-05,Bengaluru,Karnataka,India,2023-03-31,Gold
+114,Ananya,Lee,ananya.lee@example.org,+1 411 572 4432,F,1986-11-15,Montreal,QC,Canada,2022-11-12,Bronze
+115,Ava,Hall,ava.hall@example.net,+1 867 150 7554,F,1990-12-19,Vancouver,BC,Canada,2024-02-08,Gold
+116,Samuel,Thompson,samuel.thompson@example.org,+1 577 912 7449,M,1998-08-06,Boston,MA,USA,2024-05-02,
+117,William,Singh,william.singh@example.com,+1 720 717 5260,M,1964-09-17,Austin,TX,USA,2023-08-11,Silver
+118,Ananya,O'Brien,ananya.obrien@mail.example.com,,F,1962-09-25,Houston,TX,USA,2024-12-16,Silver
+119,Isla,Schmidt,isla.schmidt@example.org,+1 895 732 5627,F,1979-05-17,Chicago,IL,USA,2022-05-20,Silver
+120,James,Becker,james.becker2@example.com,+1 390 117 3231,M,1959-03-15,Houston,TX,USA,2024-01-18,
+121,Arjun,Roy,arjun.roy@example.net,+1 588 424 8024,M,1993-12-07,Denver,CO,USA,2021-03-29,Silver
+122,Sophia,Brown,sophia.brown@mail.example.com,+1 718 880 3053,,1974-06-12,Los Angeles,CA,USA,2022-11-30,Bronze
+123,Felix,King,felix.king@example.com,+1 572 988 4099,M,1974-04-22,Seattle,WA,USA,2021-02-21,Bronze
+124,Mason,Harris,mason.harris@example.net,+91 910 756 1358,M,1990-02-12,Mumbai,Maharashtra,India,2023-03-10,Gold
+125,Mia,Nair,mia.nair@example.org,+49 558 295 2542,F,1993-09-24,Berlin,,Germany,2024-07-10,Silver
+126,Charlotte,Anderson,charlotte.anderson@example.org,+49 780 245 8578,F,1996-09-20,Munich,,Germany,2021-12-28,Platinum
+127,Meera,Mitchell,meera.mitchell@mail.example.com,+91 249 359 8406,F,1970-07-18,Bengaluru,Karnataka,India,2023-12-25,Platinum
+128,Sara,Brown,sara.brown@example.com,,F,1992-10-26,Houston,TX,USA,2024-07-17,Bronze
+129,Emma,Hall,emma.hall@example.com,,F,1999-03-12,Houston,TX,USA,2021-05-29,Bronze
+130,Lucas,Iyer,lucas.iyer@example.net,+61 637 230 7705,M,2002-03-31,Sydney,NSW,Australia,2023-04-13,Bronze
+131,Benjamin,Smith,benjamin.smith@example.com,+91 341 783 9672,M,1980-01-26,Mumbai,Maharashtra,India,2021-12-27,Silver
+132,Oliver,Lewis,oliver.lewis@example.net,+61 835 316 9209,M,1974-11-21,Perth,WA,Australia,2023-08-26,Gold
+133,Rohan,Lewis,rohan.lewis@example.org,,M,1975-12-05,Houston,TX,USA,2023-05-30,Gold
+134,Ananya,Weber,ananya.weber@mail.example.com,+91 696 596 6036,F,2001-08-31,Hyderabad,Telangana,India,2021-12-29,
+135,Matthew,Singh,matthew.singh@example.net,+1 240 702 9474,M,1984-02-16,Los Angeles,CA,USA,2022-07-18,Bronze
+136,Mia,Garcia,mia.garcia@example.com,+1 807 338 5262,F,1986-10-12,Vancouver,BC,Canada,2023-03-03,Bronze
+137,Priya,Lee,priya.lee@example.org,+1 534 345 9760,F,1970-04-13,Toronto,ON,Canada,2024-04-16,Bronze
+138,Olivia,Nair,olivia.nair@mail.example.com,+1 453 905 2255,F,1977-02-20,Houston,TX,USA,2022-09-01,Platinum
+139,Mason,Lopez,mason.lopez@example.net,+1 276 206 4622,M,1997-03-13,New York,NY,USA,2022-10-11,Bronze
+140,Olivia,Roy,olivia.roy@example.com,+61 394 443 5484,F,1955-05-09,Sydney,NSW,Australia,2023-05-03,Bronze
+141,Meera,Anderson,meera.anderson@mail.example.com,+1 388 673 9871,F,1965-01-16,Toronto,ON,Canada,2021-11-07,Platinum
+142,Ava,King,ava.king@example.org,+91 229 631 3349,F,,Pune,Maharashtra,India,2022-03-01,Gold
+143,Daniel,Sharma,daniel.sharma@example.com,,M,1990-11-22,Berlin,,Germany,2021-12-28,Bronze
+144,Felix,Campbell,felix.campbell@example.org,+91 535 234 5879,M,1975-11-13,Bengaluru,Karnataka,India,2023-07-17,Gold
+145,William,Johnson,william.johnson@mail.example.com,+1 332 559 5843,M,1985-01-25,Seattle,WA,USA,2023-11-20,Bronze
+146,Jack,Clark,jack.clark@mail.example.com,+61 975 826 4236,M,1968-11-17,Sydney,NSW,Australia,2023-03-23,
+147,Olivia,Young,olivia.young@example.org,,F,1964-04-18,Miami,FL,USA,2024-12-28,Bronze
+148,Lucas,White,lucas.white@example.net,+91 258 270 2194,M,1970-05-06,Hyderabad,Telangana,India,2024-10-20,Bronze
+149,Samuel,Johnson,samuel.johnson@example.net,+91 271 273 6708,,1971-03-08,Bengaluru,Karnataka,India,2021-09-27,Gold
+150,Henry,Weber,henry.weber@example.com,,M,1978-08-20,Vancouver,BC,Canada,2023-02-02,Bronze
+151,Mason,Lopez,mason.lopez2@example.org,+44 792 914 2536,M,1993-06-08,Manchester,,UK,2024-04-27,Bronze
+152,Charlotte,Chen,charlotte.chen@mail.example.com,+61 960 675 5181,F,1956-08-07,Melbourne,VIC,Australia,2023-06-21,
+153,Lily,Evans,lily.evans@example.net,+61 685 977 6507,F,1973-05-08,Melbourne,VIC,Australia,2024-10-19,Bronze
+154,Mason,Hoffmann,mason.hoffmann@mail.example.com,+61 998 870 5991,M,1962-12-14,Perth,WA,Australia,2023-01-29,Gold
+155,Noah,Baker,noah.baker@example.com,+61 352 481 7817,M,1992-07-23,Perth,WA,Australia,2023-06-09,Silver
+156,Priya,Lee,priya.lee@example.net,+49 444 376 7450,F,1983-07-22,Munich,,Germany,2022-05-07,
+157,Hannah,Lee,hannah.lee@example.com,+1 237 667 3555,F,1962-02-25,Miami,FL,USA,2021-11-06,Bronze
+158,Max,Wagner,max.wagner@mail.example.com,+1 830 500 1804,M,1985-03-10,San Francisco,CA,USA,2024-12-18,Gold
+159,Nora,Young,nora.young@example.org,+91 770 316 8204,F,1989-12-24,Pune,Maharashtra,India,2023-05-05,
+160,Isla,Lee,isla.lee@example.org,,F,1984-05-06,Perth,WA,Australia,2023-12-25,
+161,Charlotte,Smith,charlotte.smith@mail.example.com,+91 227 451 9978,F,1957-10-14,Delhi,Delhi,India,2022-08-17,Silver
+162,Sophia,Gupta,sophia.gupta@mail.example.com,+1 697 114 8262,F,1973-07-23,Los Angeles,CA,USA,2024-12-15,
+163,Mason,Iyer,mason.iyer@example.com,+61 371 972 4586,M,1956-09-02,Brisbane,QLD,Australia,2023-02-19,Silver
+164,Freya,Clark,freya.clark@mail.example.com,+1 459 231 2833,F,1997-05-15,Toronto,ON,Canada,2023-07-11,Bronze
+165,Ethan,Brown,ethan.brown@example.com,+91 859 846 4696,M,2001-06-09,Bengaluru,Karnataka,India,2022-06-04,Bronze
+166,Grace,Anderson,grace.anderson@example.net,+1 437 217 8515,F,1990-08-13,Denver,CO,USA,2023-06-20,Platinum
+167,Daniel,Weber,daniel.weber@example.net,,M,2004-04-25,Melbourne,VIC,Australia,2023-07-22,Platinum
+168,Leon,Weber,leon.weber@example.org,+1 780 218 4607,M,1998-11-11,Seattle,WA,USA,2021-02-16,Platinum
+169,Lena,Weber,lena.weber@example.com,,F,1976-10-12,Manchester,,UK,2024-11-23,
+170,Freya,Wilson,freya.wilson@mail.example.com,+91 452 990 8207,,1980-03-05,Bengaluru,Karnataka,India,2024-07-19,
+171,Priya,Chen,priya.chen@mail.example.com,+61 294 479 6623,F,1970-10-10,Sydney,NSW,Australia,2024-12-11,Bronze
+172,Charlotte,Walker,charlotte.walker@example.org,+61 570 802 3261,F,1997-04-17,Perth,WA,Australia,2023-10-16,Bronze
+173,Ava,Hall,ava.hall@example.org,+1 664 765 4465,F,1963-07-31,Houston,TX,USA,2022-10-15,Bronze
+174,Amelia,Clark,amelia.clark2@example.com,+1 516 387 4378,,1987-09-20,Miami,FL,USA,2022-05-06,Silver
+175,Olivia,Sharma,olivia.sharma@mail.example.com,+1 743 350 8423,F,2004-04-01,New York,NY,USA,2021-01-13,
+176,Isla,Thompson,isla.thompson@mail.example.com,,,1984-07-28,Sydney,NSW,Australia,2024-06-12,Bronze
+177,Mia,Scott,mia.scott@example.com,+49 998 734 5527,F,2002-07-20,Frankfurt,,Germany,2022-02-03,Bronze
+178,Samuel,Gagnon,samuel.gagnon@example.net,+1 715 290 3655,M,1964-05-02,Toronto,ON,Canada,2022-11-15,Silver
+179,Jonas,Baker,jonas.baker@example.org,+61 706 402 9610,M,1969-05-14,Melbourne,VIC,Australia,2024-01-15,
+180,Emily,Lopez,emily.lopez@example.org,+1 886 484 7373,F,1977-02-01,San Francisco,CA,USA,2023-10-12,Silver
+181,Thomas,Anderson,thomas.anderson@example.com,+44 458 618 8700,M,,Birmingham,,UK,2021-10-21,
+182,Lily,Wagner,lily.wagner@example.com,+1 260 720 2476,F,1960-06-13,Miami,FL,USA,2024-06-03,
+183,Amelia,Sharma,amelia.sharma@mail.example.com,+91 892 500 8712,F,1992-05-17,Hyderabad,Telangana,India,2024-07-23,Gold
+184,Chloe,Garcia,chloe.garcia@example.net,+1 988 438 6543,F,1964-08-13,New York,NY,USA,2021-06-03,Gold
+185,Charlotte,Hughes,charlotte.hughes@mail.example.com,+44 603 592 5467,F,1994-08-19,Edinburgh,,UK,2024-08-23,Bronze
+186,Priya,Edwards,priya.edwards@example.net,+61 778 670 5175,F,1978-09-04,Perth,WA,Australia,2021-09-26,Silver
+187,Isla,Smith,isla.smith@example.com,+1 755 888 7260,F,1996-05-01,Los Angeles,CA,USA,2022-11-10,Gold
+188,Mia,Chen,mia.chen@mail.example.com,+1 843 566 6098,F,1963-08-04,Los Angeles,CA,USA,2023-04-29,Silver
+189,Olivia,Sharma,olivia.sharma2@example.com,,F,1997-09-12,Calgary,AB,Canada,2022-03-31,Silver
+190,Aarav,Fischer,aarav.fischer@mail.example.com,+1 560 225 2033,M,1959-12-31,Austin,TX,USA,2021-05-16,
+191,Liam,Harris,liam.harris@example.com,+1 986 403 4680,M,,Toronto,ON,Canada,2024-07-06,Bronze
+192,Nora,Hoffmann,nora.hoffmann@example.net,,F,1968-04-09,Mumbai,Maharashtra,India,2021-01-18,Bronze
+193,William,Singh,william.singh2@example.net,+49 503 361 5471,M,1960-05-10,Frankfurt,,Germany,2023-07-18,
+194,Samuel,Baker,samuel.baker@example.org,+1 511 701 2901,M,1968-02-03,Seattle,WA,USA,2023-03-18,Bronze
+195,Olivia,Johnson,olivia.johnson@mail.example.com,+91 843 415 1089,F,1956-08-24,Pune,Maharashtra,India,2023-05-12,Platinum
+196,Chloe,Evans,chloe.evans@example.org,+44 668 212 2965,F,2004-11-24,Manchester,,UK,2022-07-19,
+197,Olivia,Becker,olivia.becker@example.org,+49 813 598 7563,F,,Munich,,Germany,2021-06-19,Bronze
+198,Lucas,Lee,lucas.lee@example.com,+1 410 589 9113,M,1976-10-12,Seattle,WA,USA,2021-02-14,Silver
+199,Sophia,Lewis,sophia.lewis@example.org,+1 328 490 4912,F,1999-12-07,Seattle,WA,USA,2024-06-13,
+200,Sophia,Nguyen,sophia.nguyen@example.org,+1 863 397 8663,,1994-11-02,Montreal,QC,Canada,2022-02-16,Bronze
+201,Nora,Gupta,nora.gupta@mail.example.com,+49 298 701 1962,F,1956-10-04,Berlin,,Germany,2024-04-07,
+202,Ella,Nair,ella.nair@mail.example.com,+44 754 251 7972,F,1971-03-19,Edinburgh,,UK,2022-03-17,
+203,Henry,White,henry.white@example.org,+1 938 495 3757,M,1997-08-18,Austin,TX,USA,2021-11-07,Silver
+204,Vikram,Brown,vikram.brown@example.org,,M,1997-06-03,Seattle,WA,USA,2023-05-09,
+205,Lucas,Lewis,lucas.lewis@example.net,+44 491 177 6046,M,1972-08-02,Birmingham,,UK,2021-05-06,Silver
+206,Benjamin,Weber,benjamin.weber@mail.example.com,+91 473 487 2122,,1989-11-06,Mumbai,Maharashtra,India,2024-12-24,
+207,Grace,Anderson,grace.anderson@example.com,+91 573 937 7313,F,1998-10-29,Bengaluru,Karnataka,India,2024-12-01,
+208,Clara,Walker,clara.walker@mail.example.com,+1 433 496 6099,F,1985-01-28,Los Angeles,CA,USA,2023-03-27,Platinum
+209,Isla,Evans,isla.evans@example.org,,F,1999-09-30,Los Angeles,CA,USA,2023-06-15,Bronze
+210,Sophia,King,sophia.king@example.org,+1 679 781 2366,F,1982-06-14,Miami,FL,USA,2024-06-02,Silver
+211,Daniel,Tremblay,daniel.tremblay@example.org,+1 364 736 5568,M,1971-04-26,Montreal,QC,Canada,2023-01-02,
+212,Max,Martin,max.martin@example.net,+91 708 902 4823,M,1998-12-29,Hyderabad,Telangana,India,2021-04-30,Bronze
+213,Chloe,White,chloe.white@example.net,+49 965 171 9033,F,1982-10-28,Berlin,,Germany,2024-12-27,Gold
+214,Ethan,Hughes,ethan.hughes@example.org,+1 714 698 4387,M,2001-07-07,Chicago,IL,USA,2021-02-24,
+215,Oliver,Smith,oliver.smith@example.org,+1 946 795 3436,M,1981-01-23,Seattle,WA,USA,2021-05-23,Gold
+216,Daniel,Murphy,daniel.murphy@example.net,,M,1972-08-21,Hamburg,,Germany,2024-01-24,Silver
+217,Meera,Reddy,meera.reddy@mail.example.com,+1 911 180 8499,F,1967-07-10,Montreal,QC,Canada,2023-11-14,
+218,Amelia,King,amelia.king@example.org,+49 415 357 8512,F,1957-11-08,Hamburg,,Germany,2023-12-07,Bronze
+219,Emily,Lewis,emily.lewis@example.org,,F,1994-05-15,London,,UK,2024-07-01,Bronze
+220,Isla,Gagnon,isla.gagnon@example.com,+44 396 609 8032,F,1965-09-16,Birmingham,,UK,2024-05-15,Silver
+221,Noah,Nguyen,noah.nguyen@mail.example.com,+1 347 710 5415,M,1963-08-31,Boston,MA,USA,2024-11-18,
+222,Leon,Anderson,leon.anderson@mail.example.com,+1 425 404 6860,M,1969-06-07,San Francisco,CA,USA,2023-06-30,Bronze
+223,Freya,Wagner,freya.wagner@example.org,+1 888 948 3695,F,2005-08-03,Montreal,QC,Canada,2023-03-17,Bronze
+224,Arjun,Schmidt,arjun.schmidt@example.com,+1 639 216 6909,M,1964-04-19,New York,NY,USA,2022-03-13,Bronze
+225,Priya,Lee,priya.lee@mail.example.com,+1 998 544 1768,F,1970-02-05,Calgary,AB,Canada,2024-02-24,Gold
+226,Ava,Becker,ava.becker@example.org,+1 562 464 3203,F,1974-04-20,Montreal,QC,Canada,2021-10-22,Silver
+227,Matthew,Baker,matthew.baker@example.net,+1 968 632 4653,M,2004-08-01,Houston,TX,USA,2022-09-20,Bronze
+228,Benjamin,Schmidt,benjamin.schmidt@mail.example.com,+61 990 498 7943,M,1995-06-17,Melbourne,VIC,Australia,2023-10-15,Bronze
+229,William,King,william.king@example.org,+49 657 447 1368,M,1961-12-15,Hamburg,,Germany,2024-04-08,Silver
+230,Zoe,Nair,zoe.nair@example.com,,F,1978-12-21,Austin,TX,USA,2021-12-18,
+231,Benjamin,Johnson,benjamin.johnson@example.org,+49 647 449 4285,M,1959-03-16,Frankfurt,,Germany,2021-04-12,
+232,Hannah,Edwards,hannah.edwards@mail.example.com,+1 270 251 5464,F,1961-06-26,Miami,FL,USA,2023-12-07,Gold
+233,Samuel,Singh,samuel.singh@example.org,+1 284 923 6809,M,1961-07-06,San Francisco,CA,USA,2024-03-28,Gold
+234,Emily,Anderson,emily.anderson@example.com,+1 298 417 1906,F,2002-02-10,Vancouver,BC,Canada,2024-03-09,
+235,Emma,Smith,emma.smith@example.net,+1 513 926 1708,F,2001-10-11,Austin,TX,USA,2024-06-27,
+236,James,Reddy,james.reddy@mail.example.com,+1 688 190 3297,M,1961-08-01,Boston,MA,USA,2023-04-09,Gold
+237,Lucas,Roy,lucas.roy@example.net,+1 844 929 6310,M,1993-10-18,Calgary,AB,Canada,2023-05-10,
+238,Aarav,Anderson,aarav.anderson@example.com,+49 774 437 1784,M,1961-04-01,Munich,,Germany,2021-06-30,Silver
+239,Isla,Campbell,isla.campbell@example.com,,F,1984-01-02,Toronto,ON,Canada,2023-05-23,
+240,Thomas,Tremblay,thomas.tremblay@mail.example.com,,M,1960-03-05,Miami,FL,USA,2021-08-17,Bronze
+241,Arjun,Patel,arjun.patel@example.com,+1 242 352 2415,M,,Miami,FL,USA,2021-02-09,Gold
+242,Sophia,Kelly,sophia.kelly@example.com,,,1968-08-07,Pune,Maharashtra,India,2024-07-03,
+243,Oliver,Patel,oliver.patel@example.org,+44 572 211 4188,M,1965-03-23,London,,UK,2021-03-14,Silver
+244,Max,Iyer,max.iyer@example.net,,M,1978-11-03,Melbourne,VIC,Australia,2023-06-05,
+245,Benjamin,Fischer,benjamin.fischer@example.com,+1 306 829 9148,M,1983-04-03,Seattle,WA,USA,2023-08-07,
+246,Harry,Hall,harry.hall@example.net,+1 318 617 4319,M,1991-08-08,Miami,FL,USA,2024-05-27,Gold
+247,Jack,Schmidt,jack.schmidt@example.net,+1 458 466 2503,M,1989-07-07,Boston,MA,USA,2024-08-11,
+248,William,Lopez,william.lopez@example.org,,M,1963-01-11,Birmingham,,UK,2023-09-13,Gold
+249,Oliver,Chen,oliver.chen@example.net,+1 984 147 1910,M,1958-06-28,San Francisco,CA,USA,2021-03-11,Bronze
+250,William,Iyer,william.iyer@example.com,+49 460 152 1112,,1961-09-02,Berlin,,Germany,2024-11-28,Silver
+251,Aarav,Campbell,aarav.campbell@mail.example.com,+1 948 497 3500,M,2001-07-21,Austin,TX,USA,2024-08-06,Silver
+252,Ethan,Rodriguez,ethan.rodriguez@example.net,+91 825 680 7644,M,2001-01-10,Bengaluru,Karnataka,India,2023-02-09,Platinum
+253,Sophia,Hughes,sophia.hughes@example.org,,F,1982-12-22,Pune,Maharashtra,India,2024-12-29,Bronze
+254,Leon,Brown,leon.brown@example.net,,M,1994-02-08,Birmingham,,UK,2023-10-13,Gold
+255,Ethan,Murphy,ethan.murphy@example.net,+1 531 484 7064,M,1993-08-18,Miami,FL,USA,2021-08-28,Bronze
+256,Felix,Schmidt,felix.schmidt@example.com,+91 400 512 7822,M,,Hyderabad,Telangana,India,2021-12-29,Bronze
+257,Emma,Hughes,emma.hughes@example.net,+91 382 742 2896,F,,Mumbai,Maharashtra,India,2024-12-27,Bronze
+258,Max,Taylor,max.taylor@example.org,,M,1965-09-14,Vancouver,BC,Canada,2024-04-09,Silver
+259,Zoe,Campbell,zoe.campbell@example.org,+1 321 592 1445,F,1981-05-25,Austin,TX,USA,2022-06-07,Gold
+260,Felix,Hughes,felix.hughes@mail.example.com,+1 383 719 6443,M,1995-11-17,Houston,TX,USA,2023-05-18,Bronze
