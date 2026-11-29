@@ -1,4 +1,4 @@
-# 🛒 SQL Practice Lab
+# SQL Practice Lab
 
 ### 87 hands-on SQL problems, from your first `SELECT` to window functions, all on one realistic retail database.
 
