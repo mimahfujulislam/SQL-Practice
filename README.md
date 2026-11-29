@@ -2567,4 +2567,4 @@ Released under the [MIT License](LICENSE). The dataset is entirely fictional and
 
 ---
 
-<p align="center"><b>Happy querying! 🚀</b><br>If this repository helped you, consider giving it a ⭐</p>
+<p align="center"><b>Happy querying! </b><br>If this repository helped you, consider giving it a ⭐</p>
