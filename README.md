@@ -62,8 +62,8 @@ sql-practice-lab/
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/<your-username>/sql-practice-lab.git
-cd sql-practice-lab
+git clone https://github.com/<your-username>/SQL-Practice.git
+cd SQL-Practice
 
 # 2. Create the database and load everything (schema + data)
 createdb meridian_market
